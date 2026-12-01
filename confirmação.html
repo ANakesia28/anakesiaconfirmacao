@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Confirmação de Presença | Ana Késia & Maykon</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style confirmacao.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="hero">
+            <span class="eyebrow">UM NOVO LAR, UMA NOVA HISTÓRIA</span>
+
+            <div class="heart">♡</div>
+
+            <h1>Ana Késia <span>&</span> Maykon</h1>
+
+            <p class="intro">
+                Estamos muito felizes em compartilhar esse momento especial
+                com você! Será uma alegria ter sua presença no nosso chá
+                de casa nova.
+            </p>
+        </header>
+
+        <section class="event-card">
+            <span class="eyebrow">ANOTE NA AGENDA</span>
+
+            <h2>Chá de Casa Nova</h2>
+
+            <div class="event-info">
+                <div>
+                    <span>Data</span>
+                    <strong>10 de abril de 2027</strong>
+                </div>
+
+                <div>
+                    <span>Dia</span>
+                    <strong>Sábado</strong>
+                </div>
+
+                <div>
+                    <span>Horário</span>
+                    <strong>15h</strong>
+                </div>
+
+                <div>
+                    <span>Local</span>
+                    <strong>Em breve</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="confirmation">
+
+            <span class="eyebrow">SUA PRESENÇA É ESPECIAL</span>
+
+            <h2>Confirme sua presença</h2>
+
+            <p class="description">
+                Preencha as informações abaixo para nos avisar
+                se poderá participar desse momento conosco.
+            </p>
+
+            <form id="confirmation-form">
+
+                <div class="form-group">
+                    <label for="guest-name">Seu nome completo</label>
+
+                    <input
+                        type="text"
+                        id="guest-name"
+                        placeholder="Digite seu nome"
+                        required
+                    >
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Você poderá comparecer?</legend>
+
+                    <label class="radio-option">
+                        <input
+                            type="radio"
+                            name="attendance"
+                            value="Sim, vou comparecer!"
+                            required
+                        >
+                        <span>Sim, estarei presente! ♡</span>
+                    </label>
+
+                    <label class="radio-option">
+                        <input
+                            type="radio"
+                            name="attendance"
+                            value="Não poderei comparecer."
+                        >
+                        <span>Infelizmente, não poderei ir.</span>
+                    </label>
+                </fieldset>
+
+                <div class="form-group" id="companions-group">
+                    <label for="companions">
+                        Quantos acompanhantes irão com você?
+                    </label>
+
+                    <select id="companions">
+                        <option value="0">Somente eu</option>
+                        <option value="1">1 acompanhante</option>
+                        <option value="2">2 acompanhantes</option>
+                        <option value="3">3 acompanhantes</option>
+                        <option value="4">4 acompanhantes</option>
+                        <option value="5">5 acompanhantes</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">
+                    Enviar confirmação ♡
+                </button>
+
+            </form>
+
+            <p class="privacy">
+                Sua confirmação será enviada diretamente pelo WhatsApp.
+            </p>
+
+        </section>
+
+        <section class="verse">
+            <p>
+                “Assim, eles já não são dois, mas sim uma só carne.”
+            </p>
+
+            <span>Mateus 19:6</span>
+        </section>
+
+        <footer>
+            <p>Com amor, Ana Késia & Maykon ♡</p>
+            <small>Esperamos você para celebrar conosco!</small>
+        </footer>
+
+    </main>
+
+    <script src="js/script confirmacao.js"></script>
+
+</body>
+</html>
